@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Meu Portfólio</div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="toggle-theme" class="theme-btn">Alternar Tema</button>
+        </nav>
+    </header>
+
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <p>Olá! Seja bem-vindo ao meu portfólio profissional. Sou um profissional focado na área de tecnologia, buscando constantemente aprimorar minhas habilidades em desenvolvimento de sistemas, infraestrutura de redes e segurança da informação.</p>
+            <p>Tenho grande interesse em automação, desenvolvimento backend e proteção de ambientes digitais. Nos meus tempos livres, gosto de estudar novas tecnologias, praticar labs de rede e acompanhar fóruns técnicos.</p>
+        </div>
+    </section>
+
+    <section id="formacao" class="section bg-light">
+        <div class="container">
+            <h2>Formação Acadêmica & Certificações</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Formação Educacional</h3>
+                    <p><strong>Estudante de Engenharia / Tecnologia</strong></p>
+                    <p>Foco em desenvolvimento de software, arquitetura de sistemas e metodologias ágeis.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Certificações Complementares</h3>
+                    <p>• Operações de Cibersegurança e Defesa de Redes</p>
+                    <p>• Infraestrutura de Nuvem (AWS Ecosystem)</p>
+                    <p>• Automação de Processos e Scripts com Python</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Idiomas</h3>
+                    <p>• Português (Nativo) | Inglês (Técnico para leitura e documentação)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2>Portfólio de Projetos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Scripts de Automação</h3>
+                    <p>Desenvolvimento de ferramentas em Python para automação de tarefas rotineiras, coleta de dados (web scraping) e manipulação de arquivos.</p>
+                    <a href="https://github.com" target="_blank" class="btn">Ver Repositório</a>
+                </div>
+                <div class="project-card">
+                    <h3>Laboratórios de Redes e Segurança</h3>
+                    <p>Configuração, auditoria e simulação de topologias de rede seguras, mitigando vulnerabilidades comuns de infraestrutura.</p>
+                    <a href="https://github.com" target="_blank" class="btn">Ver Detalhes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section bg-light">
+        <div class="container">
+            <h2>Contato</h2>
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@dominio.com">
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem aqui..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
